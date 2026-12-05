@@ -16,7 +16,7 @@ SOCIAL_LINKS = {
     "LinkedIn": "",
     "GitHub": "",
 }
-PROFILE_PHOTO = Path(__file__).parent / ".venv" / "profile.jig" / "my profile.jpg"
+PROFILE_PHOTO = Path(__file__).parent / "my profile.jpg"
 
 
 st.set_page_config(page_title=f"{PROFILE_NAME} | My Profile", page_icon="🌷", layout="wide")
